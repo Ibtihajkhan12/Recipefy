@@ -10,8 +10,8 @@ const Footer = () => {
         </div>
         {/* Web Info */}
         <div className="text-sm">
-          {/* <p>Pusaka Manggala</p>
-          <p>Bandung, Indonesia 2023</p> */}
+          <p>Ibtihaj Khan</p>
+          <p>Pakistan , karachi 2025</p>
         </div>
       </div>
     </footer>
